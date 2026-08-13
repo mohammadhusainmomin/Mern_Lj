@@ -10,6 +10,7 @@ import Form from './component/Form';
 import Navbar from './component/Nav';
 import Sidenav from './component/Sidenav';
 import Footer from './component/Footer';
+import Performancopt from './component/Performancopt';
 
 function App() {
     return (
@@ -33,6 +34,7 @@ function App() {
                     <Route path="/TrafficSignal" element={<TrafficSignal />} />
                     <Route path="/Form" element={<Form />} />
                     <Route path="/List" element={<List />} />
+                    <Route path="/Performancopt" element={<Performancopt />} />
                 </Routes>
             </main>
 

@@ -57,6 +57,13 @@ const Nav = () => {
           >
             List
           </Link>
+        </li> <li>
+          <Link
+            to="/Performancopt"
+            className="text-slate-300 hover:text-cyan-400 transition duration-200"
+          >
+            Performanc
+          </Link>
         </li>
       </ul>
     </nav>
